@@ -1,0 +1,25 @@
+# Core dependencies for the Private Company Intelligence Tracker
+
+# Web parsing (HTML)
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# PDF parsing
+pdfplumber>=0.10.0
+
+# Image processing and OCR
+pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Data processing and Excel export
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# HTTP requests (for LLM API calls)
+requests>=2.31.0
+
+# Database ORM (optional; sqlite3 is built into Python)
+sqlalchemy>=2.0.0
+
+# Installation command
+pip install -r requirements.txt
