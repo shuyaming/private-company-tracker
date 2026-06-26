@@ -1,5 +1,3 @@
-# Private_Company_Intelligence_Tracker.md
-```markdown
 # Design Document: Private Company Intelligence Tracker
 
 ## 1. Data Model
